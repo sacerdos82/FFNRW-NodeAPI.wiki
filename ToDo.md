@@ -1,2 +1,2 @@
 * Client Anzahl pro Community
-* Client Anzahl Gesamt
+* Client Anzahl Gesamt (Erledigt)
